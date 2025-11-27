@@ -1,0 +1,25 @@
+header {
+  text-align: center;
+}
+
+h1 {
+  text-align: center;
+}
+
+section {
+  text-align: center;
+}
+
+.featured a {
+  display: block;
+  margin-left: 50px;
+}
+
+.featured p {
+  margin: 0%;
+  margin-left: 50px;
+}
+
+.ingredients {
+  margin-left: 30%;
+}
